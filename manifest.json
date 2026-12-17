@@ -1,0 +1,27 @@
+{
+  "name": "ブヒ｜部費の収支・集金・会計報告",
+  "short_name": "ブヒ",
+  "description": "設定：部の名前・年度・前年度からの繰越金・部費（1回いくら）と集金の回（4月・5月…／前期・後期）・部員（名簿の貼り付け可）。集金：部員×回のマスをタップで「納めた日」が入る。未納の人の一覧とお知らせ文のコピー。出入り：日付・収入／支出・項",
+  "id": "/buhi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ca8a04",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
